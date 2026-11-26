@@ -205,3 +205,156 @@ summary { color: var(--azul); cursor: pointer; }
   .totais { grid-template-columns: repeat(6, 1fr); }
   .colunas { columns: 4; }
 }
+
+html.dark {
+  color-scheme: dark;
+
+  --papel: #111827;
+  --branco: #1f2937;
+  --tinta: #f3f4f6;
+  --tinta-suave: #aeb8c6;
+  --linha: #374151;
+
+  --azul: #7db7ff;
+  --azul-escuro: #4b91dc;
+  --vermelho: #ff7b85;
+}
+
+/* Ajustes de elementos com cores fixas */
+html.dark .situacao.eleito {
+  background: #374151;
+  color: #ffffff;
+}
+
+html.dark .botao.contorno {
+  color: var(--azul);
+}
+
+html.dark .botao.contorno:hover {
+  background: var(--azul);
+  color: #111827;
+}
+
+html.dark .opcao {
+  background: #202b3b;
+  border-color: #465469;
+  color: #e5eaf2;
+}
+
+html.dark .opcao:hover {
+  background: #2b3a50;
+  border-color: #8abfff;
+  color: #ffffff;
+}
+
+/* Opção de eleição selecionada: fundo azul claro com texto escuro legível. */
+html.dark .opcao.ativa {
+  background: #8abfff;
+  border-color: #8abfff;
+  color: #101827;
+}
+
+/* Cargo selecionado: evita texto branco sobre fundo quase branco. */
+html.dark .opcao.escura.ativa {
+  background: #34445c;
+  border-color: #8abfff;
+  color: #ffffff;
+}
+
+/* Campos de pesquisa */
+html.dark input,
+html.dark input[type="search"] {
+  background: #202b3b;
+  color: #f3f4f6;
+  border-color: #526176;
+  caret-color: #ffffff;
+}
+
+html.dark input::placeholder {
+  color: #aeb8c6;
+  opacity: 1;
+}
+
+html.dark input:focus {
+  border-color: #8abfff;
+  outline: 2px solid #8abfff;
+  outline-offset: 1px;
+}
+
+/* Botões e links de ação */
+html.dark .botao {
+  background: #8abfff;
+  color: #101827;
+}
+
+html.dark .botao:hover {
+  background: #b2d5ff;
+  color: #101827;
+}
+
+html.dark .botao.contorno {
+  background: transparent;
+  color: #a8ceff;
+  border-color: #8abfff;
+}
+
+html.dark .botao.contorno:hover {
+  background: #8abfff;
+  color: #101827;
+}
+
+html.dark .limpar,
+html.dark .trilha a,
+html.dark .aviso a,
+html.dark .nota-fonte a {
+  color: #a8ceff;
+}
+
+html.dark .limpar:hover,
+html.dark .trilha a:hover,
+html.dark .aviso a:hover,
+html.dark .nota-fonte a:hover {
+  color: #d2e5ff;
+}
+
+/* Bordas e superfícies dos elementos da área de resultados */
+html.dark .filtros,
+html.dark .nota-fonte {
+  border-color: #465469;
+}
+
+html.dark .aviso,
+html.dark .status-apuracao,
+html.dark .totais,
+html.dark .candidatos {
+  background: #1b2636;
+  border-color: #465469;
+}
+
+html.dark .totais div,
+html.dark .candidato {
+  border-color: #465469;
+}
+
+html.dark .status-apuracao.iniciada {
+  border-color: #8abfff;
+  color: #a8ceff;
+}
+
+html.dark .situacao.turno {
+  border-color: #aeb8c6;
+  color: #e5eaf2;
+}
+
+html.dark .situacao.eleito {
+  background: #34445c;
+  color: #ffffff;
+}
+
+html.dark .barra {
+  background: #34445c;
+}
+
+html.dark :focus-visible {
+  outline-color: #8abfff;
+}

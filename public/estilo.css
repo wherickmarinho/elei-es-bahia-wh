@@ -206,6 +206,11 @@ summary { color: var(--azul); cursor: pointer; }
   .colunas { columns: 4; }
 }
 
+
+/* ==========================================
+   MODO ESCURO - INTEGRAÇÃO BAHIA HUB
+   ========================================== */
+
 html.dark {
   color-scheme: dark;
 
